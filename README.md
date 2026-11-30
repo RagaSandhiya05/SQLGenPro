@@ -1,7 +1,7 @@
 # 🧠 SQLGenPro
 ### AI-Powered Database Intelligence Platform
 
-**Transform natural-language questions into SQL. Explore database structures. Turn data into meaningful insights.**
+<i>**Transform natural-language questions into SQL. Explore database structures. Turn data into meaningful insights.**</i>
 
 SQLGenPro is an AI-powered database intelligence platform designed to simplify the way users interact with relational databases. It combines Large Language Model capabilities with PostgreSQL database integration to help users generate SQL queries from natural-language questions, explore database schemas, visualize table relationships, and analyze query results through an interactive interface.
 
@@ -128,45 +128,68 @@ flowchart TD
 SQLGenPro/
 │
 ├── app/
+│   │
+│   ├── core/
+│   │   ├── __init__.py
+│   │   └── config.py
+│   │
 │   ├── database/
+│   │   ├── __init__.py
+│   │   ├── connection.py
+│   │   ├── erd_generator.py
+│   │   └── schema_intelligence.py
+│   │
+│   ├── llm/
+│   │   ├── __init__.py
+│   │   ├── groq_client.py
+│   │   └── sql_generator.py
+│   │
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── ai_insights.py
+│   │   ├── analytics_engine.py
+│   │   ├── query_executor.py
+│   │   ├── query_history.py
+│   │   ├── saved_queries.py
+│   │   └── sql_validator.py
+│   │
 │   ├── ui/
+│   │   └── __init__.py
+|   |   └── main.py
+│   │
+│   ├── __init__.py
 │   └── main.py
 │
 ├── scripts/
+│   └── init.sql
 │
 ├── tests/
+│   ├── test_groq.py
+│   └── test_sql_validator.py
 │
-├── .env
+├── .env.example
 ├── .gitignore
-├── requirements.txt
-└── README.md
+├── docker-compose.yml
+├── README.md
+└── requirements.txt
 ```
-
-*The structure above represents the main project directories. Refer to the repository for the complete implementation.*
 
 ---
 
 ## ⚙️ Installation & Setup
 
-Follow these steps to run SQLGenPro locally.
-
 ### Prerequisites
 
-Make sure the following are installed:
-
-- Python 3.10 or later
+- Python 3.10+
 - PostgreSQL
 - Git
-- Graphviz (system executable)
-- A Groq API key
+- Graphviz
+- Groq API Key
 
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-```bash
+git clone https://github.com/RagaSandhiya05/SQLGenPro.git
 cd SQLGenPro
 ```
 
@@ -176,7 +199,7 @@ cd SQLGenPro
 python -m venv .venv
 ```
 
-Activate it on Windows:
+Activate on Windows:
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -190,29 +213,29 @@ pip install -r requirements.txt
 
 ### 4. Configure Environment Variables
 
-Create a `.env` file in the project root and configure your credentials.
-
-Example configuration:
+Create a `.env` file in the project root using `.env.example` as a reference.
 
 ```env
 GROQ_API_KEY=your_groq_api_key
-DATABASE_URL=your_postgresql_connection_string
+GROQ_MODEL=openai/gpt-oss-120b
+DATABASE_URL=postgresql+psycopg://username:password@localhost:5432/sqlgenpro
+APP_NAME=SQLGenPro
 ```
 
-Replace the example values with your actual credentials. Ensure the variable names match those used by your application configuration.
+Replace the placeholder values with your actual configuration.
 
-**Security note:** Never commit `.env` files, API keys, database passwords, or private credentials to GitHub.
+**Security:** Never commit `.env` files, API keys, database passwords, or other sensitive credentials to GitHub.
 
 ### 5. Configure PostgreSQL
 
 - Start your PostgreSQL server.
-- Create a database.
-- Configure the connection string.
-- Ensure the database is accessible to SQLGenPro.
+- Create a database named `sqlgenpro`.
+- Configure the `DATABASE_URL` in your `.env` file.
+- Ensure PostgreSQL is accessible to the application.
 
 ### 6. Configure Graphviz
 
-Install Graphviz and ensure its `bin` directory is available in your system PATH.
+Install Graphviz and ensure its `bin` directory is added to your system PATH.
 
 Verify the installation:
 
@@ -226,7 +249,7 @@ dot -V
 streamlit run app/main.py
 ```
 
-Open the local URL provided by Streamlit in your browser.
+Open the local URL provided by Streamlit in your browser to access SQLGenPro.
 
 ---
 
@@ -263,26 +286,25 @@ Potential directions for extending SQLGenPro include:
 - Advanced query optimization recommendations.
 - More detailed query execution analytics.
 - Role-based access and authentication.
-- Deployment with managed database infrastructure.
 - Expanded database performance insights.
 
 ---
 
 ## 👩‍💻 Developer
 
-**Raga Sandhiya R.**
+**Raga Sandhiya R**
 
 B.E. Computer Science and Engineering
 
 Interested in building practical applications at the intersection of Artificial Intelligence, Machine Learning, Generative AI, and Software Development.
 
-**Focus Areas:** AI Engineering | GenAI | Python | Database Systems | Full-Stack Development
+**Focus Areas:** AI Engineering | GenAI | Python | Full-Stack Development
 
 ---
 
 ## 📜 License
 
-This project is available under the MIT License. Add a `LICENSE` file to the repository before using this declaration.
+This project is available under the MIT License.
 
 ---
 
