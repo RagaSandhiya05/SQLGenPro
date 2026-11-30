@@ -9,9 +9,6 @@ from app.database.connection import (
 
 def render_dashboard():
 
-    # -----------------------------------
-    # PAGE HEADER
-    # -----------------------------------
 
     st.title("🧠 SQLGenPro")
 
@@ -27,9 +24,6 @@ def render_dashboard():
 
     st.divider()
 
-    # -----------------------------------
-    # SYSTEM OVERVIEW
-    # -----------------------------------
 
     st.subheader("⚡ System Overview")
 
@@ -81,9 +75,6 @@ def render_dashboard():
 
     st.divider()
 
-    # -----------------------------------
-    # PLATFORM MODULES
-    # -----------------------------------
 
     st.subheader("🚀 Platform Modules")
 
@@ -147,10 +138,6 @@ def render_dashboard():
 
     st.divider()
 
-    # -----------------------------------
-    # DATABASE OVERVIEW
-    # -----------------------------------
-
     st.subheader("🗄️ Database Overview")
 
     if connected:
@@ -177,9 +164,6 @@ def render_dashboard():
 
         st.divider()
 
-        # -----------------------------------
-        # DATABASE STATISTICS
-        # -----------------------------------
 
         st.subheader("📈 Database Statistics")
 
@@ -209,9 +193,6 @@ def render_dashboard():
 
     st.divider()
 
-    # -----------------------------------
-    # PLATFORM CAPABILITIES
-    # -----------------------------------
 
     st.subheader("✨ Built for Intelligent Data Access")
 
