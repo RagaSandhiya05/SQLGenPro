@@ -301,6 +301,63 @@ LIMIT 3;
 
 ---
 
+## ✨ Smart Auto-Visualization & Charting
+
+<p align = center>
+   <img width="1534" height="450" alt="distribution-of-restaurantname" src="https://github.com/user-attachments/assets/df0faf19-ea3f-40c3-a542-fbcc60ba8818" />
+</p>
+
+
+## 📋 Query Data Preview & Analytics Export
+
+<p align = center>
+   <img width="1755" height="332" alt="Screenshot 2026-12-01 222521" src="https://github.com/user-attachments/assets/b5c5b044-e6ba-4bc3-9cfb-b3c21270e5b3" />
+</p>
+
+
+### 🧠 AI-Generated Data Insights
+Automated analytical report generated from the query results.
+
+<details>
+<summary><b>Click to view full AI Insights Report</b></summary>
+
+#### **Executive Summary**
+The dataset is a very small snapshot (3 rows × 3 columns) of restaurant‑level rating information. For each restaurant we have an internal `restaurant_id`, the `restaurant_name`, and an `avg_rating` expressed as a high‑precision decimal string.
+
+#### **Key Findings**
+
+| restaurant_id | restaurant_name | avg_rating |
+| :--- | :--- | :--- |
+| 4 | Green Bowl | 5.0 |
+| 2 | Urban Bites | 4.0 |
+| 3 | Pizza Corner | 4.0 |
+
+* The highest average rating in the sample is **5.0** (Green Bowl).
+* Two restaurants (Urban Bites and Pizza Corner) share the same average rating of **4.0**.
+* No rating lower than 4.0 appears in the sample.
+
+#### **Patterns and Trends**
+1. **Rating Distribution (Sample)** – All observed average ratings are ≥ 4.0, suggesting that the sampled restaurants are generally well‑rated.
+2. **Duplicate Rating Values** – A tie at 4.0 indicates that multiple restaurants can achieve identical average scores; the dataset does not reveal any finer granularity (e.g., number of reviews) that might differentiate them.
+3. **Precision Consistency** – All `avg_rating` values are stored with 16 decimal places, indicating a consistent formatting approach.
+
+#### **Anomalies**
+* No obvious anomalies are present in the three rows provided.
+* The dataset is extremely limited (only three restaurants), so statistical outliers cannot be reliably identified.
+
+#### **Actionable Recommendations**
+1. **Enrich the Dataset** – Add columns such as `review_count`, `cuisine_type`, and `location` to enable deeper analysis (e.g., rating vs. volume of reviews or cuisine trends).
+2. **Normalize Rating Storage** – Convert `avg_rating` from a string to a numeric type (e.g., `DECIMAL(3,2)`) to simplify calculations and aggregations.
+3. **Expand Sample Size** – Pull a larger, representative sample of all restaurants to verify whether the high‑rating pattern holds across the full catalog.
+4. **Investigate Rating Drivers** – If the goal is to improve underperforming venues, collect qualitative feedback (review text, sentiment scores) to understand why some restaurants may fall below the observed 4.0 threshold in a broader dataset.
+5. **Implement Rating Alerts** – With a complete data feed, set up automated alerts for any restaurant whose average rating drops below a defined threshold (e.g., 3.5), enabling proactive quality management.
+
+> *Note: All observations above are strictly based on the three rows supplied; conclusions may change when additional data are incorporated.*
+
+</details>
+
+---
+
 ## 🛠️ <a id="-technology-stack"></a>Technology Stack
 
 | Category | Technologies |
