@@ -20,8 +20,8 @@ Built with Python and Streamlit, SQLGenPro brings essential database exploration
    - [Query History](#5-query-history)
    - [Saved Queries](#6-saved-queries)
    - [Centralized Application Dashboard](#7-centralized-application-dashboard)
-3. [System Architecture](#-system-architecture)
-4. [Technology Stack](#-technology-stack)
+3. [System Architecture](#system-architecture)
+4. [Technology Stack](#technology-stack)
 5. [Project Structure](#-project-structure)
 6. [Application Screenshots](#-application-screenshots)
 7. [Installation & Setup](#️-installation--setup)
@@ -36,7 +36,7 @@ Built with Python and Streamlit, SQLGenPro brings essential database exploration
 8. [Application Workflow](#-application-workflow)
 9. [Design Goals](#-design-goals)
 10. [Future Enhancements](#-future-enhancements)
-11. [Developer](#-developer)
+11. [Developer](#developer)
 12. [License](#-license)
 
 ---
@@ -94,7 +94,7 @@ Users can interact with their PostgreSQL database, obtain AI-generated SQL queri
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ <a id="system-architecture"></a>System Architecture
 
 SQLGenPro follows a modular architecture that connects the user interface, AI processing layer, database intelligence components, and PostgreSQL database.
 
@@ -138,7 +138,7 @@ flowchart TD
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ <a id="technology-stack"></a>Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -322,7 +322,7 @@ Potential directions for extending SQLGenPro include:
 
 ---
 
-## 👩‍💻 Developer
+## 👩‍💻 <a id="developer"></a>Developer
 
 **Raga Sandhiya R**
 
