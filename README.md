@@ -272,6 +272,35 @@ DATABASE RELATIONSHIPS:
 
 ---
 
+## 🤖 Natural-Language-to-SQL Interface
+
+<p align = center>
+   <img width="1746" height="640" alt="Screenshot 2026-12-01 221246" src="https://github.com/user-attachments/assets/3b9d49e0-6940-42bb-95b0-cd65939f3f68" />
+</p>
+
+### ⚡ Generated SQL Query
+
+> **Question:** *"Show me the top 3 restaurants by average customer rating."*
+
+```sql
+SELECT r.restaurant_id,
+       r.restaurant_name,
+       AVG(rev.rating) AS average_rating
+FROM reviews rev
+JOIN restaurants r ON rev.restaurant_id = r.restaurant_id
+GROUP BY r.restaurant_id, r.restaurant_name
+ORDER BY average_rating DESC
+LIMIT 3;
+```
+
+## 📊 Query Execution & Results Preview
+
+<p align = center>
+   <img width="1727" height="498" alt="Screenshot 2026-12-01 221347" src="https://github.com/user-attachments/assets/9b4afcce-f7ba-4dea-8d57-aea592686b9e" />
+</p>
+
+---
+
 ## 🛠️ <a id="-technology-stack"></a>Technology Stack
 
 | Category | Technologies |
