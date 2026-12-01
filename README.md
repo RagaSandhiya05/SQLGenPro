@@ -20,7 +20,7 @@ Built with Python and Streamlit, SQLGenPro brings essential database exploration
    - [Query History](#5-query-history)
    - [Saved Queries](#6-saved-queries)
    - [Centralized Application Dashboard](#7-centralized-application-dashboard)
-3. [System Architecture](#system-architecture)
+3. [System Architecture](#-system-architecture)
 4. [Technology Stack](#-technology-stack)
 5. [Project Structure](#-project-structure)
 6. [Application Screenshots](#-application-screenshots)
