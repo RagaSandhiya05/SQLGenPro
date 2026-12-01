@@ -166,6 +166,112 @@ flowchart TD
 
 ---
 
+## ⚡ Database Schema Overview
+
+<p align = center>
+   <img width="1735" height="378" alt="Screenshot 2026-12-01 215657" src="https://github.com/user-attachments/assets/afdc1685-3374-4afa-96a8-13a258de283d" />
+</p>
+
+
+## 📋 Interactive Table Explorer
+
+<p align = center>
+   <img width="1738" height="796" alt="Screenshot 2026-12-01 215721" src="https://github.com/user-attachments/assets/7c99515a-b53d-49cf-87d4-5934ee1d70fa" />
+</p>
+
+## 🔗 Foreign Key & Table Relationships
+
+<p align = center>
+   <img width="1727" height="485" alt="Screenshot 2026-12-01 215743" src="https://github.com/user-attachments/assets/aca1daa8-b1eb-413f-a7e0-7bc7f383d220" />
+</p>
+
+### 🤖 AI-Ready Schema Context
+Database metadata formatted for intelligent natural-language-to-SQL generation.
+
+<details>
+<summary><b>Click to expand full schema & relationships</b></summary>
+
+```text
+TABLE: restaurants
+  - restaurant_id (INTEGER) PRIMARY KEY NOT NULL
+  - restaurant_name (VARCHAR(150)) NOT NULL
+  - cuisine (VARCHAR(100))
+  - city (VARCHAR(100))
+  - rating (NUMERIC(2, 1))
+
+TABLE: menu_items
+  - item_id (INTEGER) PRIMARY KEY NOT NULL
+  - restaurant_id (INTEGER) FOREIGN KEY
+  - item_name (VARCHAR(150)) NOT NULL
+  - category (VARCHAR(100))
+  - price (NUMERIC(10, 2)) NOT NULL
+
+TABLE: users
+  - user_id (INTEGER) PRIMARY KEY NOT NULL
+  - name (VARCHAR(100)) NOT NULL
+  - email (VARCHAR(150)) UNIQUE NOT NULL
+  - city (VARCHAR(100))
+  - created_at (TIMESTAMP)
+
+TABLE: orders
+  - order_id (INTEGER) PRIMARY KEY NOT NULL
+  - user_id (INTEGER) FOREIGN KEY
+  - restaurant_id (INTEGER) FOREIGN KEY
+  - order_date (TIMESTAMP)
+  - status (VARCHAR(50))
+  - total_amount (NUMERIC(10, 2))
+
+TABLE: order_items
+  - order_item_id (INTEGER) PRIMARY KEY NOT NULL
+  - order_id (INTEGER) FOREIGN KEY
+  - item_id (INTEGER) FOREIGN KEY
+  - quantity (INTEGER) NOT NULL
+  - subtotal (NUMERIC(10, 2))
+
+TABLE: payments
+  - payment_id (INTEGER) PRIMARY KEY NOT NULL
+  - order_id (INTEGER) FOREIGN KEY
+  - payment_method (VARCHAR(50))
+  - payment_status (VARCHAR(50))
+  - amount (NUMERIC(10, 2))
+
+TABLE: reviews
+  - review_id (INTEGER) PRIMARY KEY NOT NULL
+  - user_id (INTEGER) FOREIGN KEY
+  - restaurant_id (INTEGER) FOREIGN KEY
+  - rating (INTEGER)
+  - comment (TEXT)
+  - review_date (TIMESTAMP)
+
+TABLE: sqlgenpro_query_history
+  - id (BIGINT) PRIMARY KEY NOT NULL
+  - user_question (TEXT) NOT NULL
+  - generated_sql (TEXT) NOT NULL
+  - execution_time (DOUBLE PRECISION) NOT NULL
+  - rows_returned (INTEGER) NOT NULL
+  - executed_at (TIMESTAMP)
+
+TABLE: sqlgenpro_saved_queries
+  - id (BIGINT) PRIMARY KEY NOT NULL
+  - title (VARCHAR(150)) NOT NULL
+  - description (TEXT)
+  - sql_query (TEXT) NOT NULL
+  - created_at (TIMESTAMP)
+  - updated_at (TIMESTAMP)
+
+DATABASE RELATIONSHIPS:
+  menu_items (restaurant_id) REFERENCES restaurants (restaurant_id)
+  orders (restaurant_id) REFERENCES restaurants (restaurant_id)
+  orders (user_id) REFERENCES users (user_id)
+  order_items (item_id) REFERENCES menu_items (item_id)
+  order_items (order_id) REFERENCES orders (order_id)
+  payments (order_id) REFERENCES orders (order_id)
+  reviews (restaurant_id) REFERENCES restaurants (restaurant_id)
+  reviews (user_id) REFERENCES users (user_id)
+```
+
+---
+
 ## 🛠️ <a id="-technology-stack"></a>Technology Stack
 
 | Category | Technologies |
