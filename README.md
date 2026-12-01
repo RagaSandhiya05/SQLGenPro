@@ -138,6 +138,34 @@ flowchart TD
 
 ---
 
+## 📸 Application Screenshots
+
+## ⚡ System Overview & Live PostgreSQL Status
+
+<p align = center>
+   <img width="1731" height="668" alt="Screenshot 2026-12-01 213200" src="https://github.com/user-attachments/assets/1787dd21-da47-4bda-8d78-4c81a2fd1703" />
+</p>
+
+## 🚀 Core Platform Modules
+
+<p align = center>
+<img width="1735" height="653" alt="Screenshot 2026-12-01 213225" src="https://github.com/user-attachments/assets/aafd2f1f-bc21-43a4-86b7-038babe74f3b" />
+</p>
+
+## 🗄️ Automated Schema & Table Discovery
+
+<p align = center>
+   <img width="1752" height="630" alt="Screenshot 2026-12-01 213246" src="https://github.com/user-attachments/assets/6eab0670-66f9-40b9-9a16-15e80cb7e261" />
+</p>
+
+## 📈 Database Metrics & Architecture Capabilities
+
+<p align = center>
+   <img width="1777" height="733" alt="Screenshot 2026-12-01 213319" src="https://github.com/user-attachments/assets/ed6c38d4-df80-4e36-9584-b0245453cb41" />
+</p>
+
+---
+
 ## 🛠️ <a id="-technology-stack"></a>Technology Stack
 
 | Category | Technologies |
