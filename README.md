@@ -9,6 +9,38 @@ Built with Python and Streamlit, SQLGenPro brings essential database exploration
 
 ---
 
+## 📑 Table of Contents
+
+1. [Project Overview](#-project-overview)
+2. [Key Features](#-key-features)
+   - [AI-Powered Text-to-SQL](#1-ai-powered-text-to-sql)
+   - [Intelligent Schema Explorer](#2-intelligent-schema-explorer)
+   - [Automatic ER Diagram Generation](#3-automatic-er-diagram-generation)
+   - [Interactive Analytics Dashboard](#4-interactive-analytics-dashboard)
+   - [Query History](#5-query-history)
+   - [Saved Queries](#6-saved-queries)
+   - [Centralized Application Dashboard](#7-centralized-application-dashboard)
+3. [System Architecture](#system-architecture)
+4. [Technology Stack](#-technology-stack)
+5. [Project Structure](#-project-structure)
+6. [Application Screenshots](#-application-screenshots)
+7. [Installation & Setup](#️-installation--setup)
+   - [Prerequisites](#prerequisites)
+   - [Clone the Repository](#1-clone-the-repository)
+   - [Create a Virtual Environment](#2-create-a-virtual-environment)
+   - [Install Dependencies](#3-install-dependencies)
+   - [Configure Environment Variables](#4-configure-environment-variables)
+   - [Configure PostgreSQL](#5-configure-postgresql)
+   - [Configure Graphviz](#6-configure-graphviz)
+   - [Run the Application](#7-run-the-application)
+8. [Application Workflow](#-application-workflow)
+9. [Design Goals](#-design-goals)
+10. [Future Enhancements](#-future-enhancements)
+11. [Developer](#-developer)
+12. [License](#-license)
+
+---
+
 ## 📌 Project Overview
 
 Working with relational databases often requires users to understand SQL syntax, database structures, table relationships, and query execution. This can create a learning curve for beginners and slow down everyday database interactions.
