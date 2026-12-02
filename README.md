@@ -37,7 +37,7 @@ Built with Python and Streamlit, SQLGenPro brings essential database exploration
 9. [Design Goals](#-design-goals)
 10. [Future Enhancements](#-future-enhancements)
 11. [Developer](#-developer)
-12. [License](#-license)
+12. [Let's Make Databases Smarter](#-lets-make-databases-smarter)
 
 ---
 
@@ -554,9 +554,13 @@ Interested in building practical applications at the intersection of Artificial 
 
 ---
 
-## 📜 License
+## 🚀 Let's Make Databases Smarter
 
-This project is available under the MIT License.
+What starts with a natural-language question can turn into meaningful database insights.
+
+If SQLGenPro caught your interest, **show your support with a ⭐ on this repository!**
+
+Every star, suggestion, and contribution helps this project grow. Let's make database interaction smarter, together!
 
 ---
 
