@@ -358,6 +358,50 @@ The dataset is a very small snapshot (3 rows × 3 columns) of restaurant‑level
 
 ---
 
+## 🕒 Query History & Performance Summary
+
+<p align = center>
+   <img width="1732" height="507" alt="Screenshot 2026-12-02 120422" src="https://github.com/user-attachments/assets/91dd08b5-f3b4-453a-84df-b18973cec711" />
+</p>
+
+
+## 📜 Previously Executed Queries
+
+<p align = center>
+   <img width="1730" height="425" alt="Screenshot 2026-12-02 120443" src="https://github.com/user-attachments/assets/28e42983-8338-46e9-8685-f1d70d8a2c07" />
+</p>
+
+
+## 🔍 Query Audit, SQL Replay & Management
+
+<p align = center>
+   <img width="1702" height="767" alt="Screenshot 2026-12-02 120548" src="https://github.com/user-attachments/assets/1cbd1c5f-621e-42b7-b0c3-a65a36e1dabf" />
+</p>
+
+---
+
+## ⭐ Personal SQL Library & Query Creation
+
+<p align = center>
+   <img width="1757" height="765" alt="Screenshot 2026-12-02 122022" src="https://github.com/user-attachments/assets/25341df8-aa2f-41e9-8231-2ba19b50cbd7" />
+</p>
+
+
+## 📚 Saved Query Library, Search & Replay
+
+<p align = center>
+   <img width="1723" height="686" alt="Screenshot 2026-12-02 122057" src="https://github.com/user-attachments/assets/d79a7fec-29bf-4391-a049-5fabbb328936" />
+</p>
+
+
+## ✏️ Edit & Update Saved Queries
+
+<p align = center>
+   <img width="1710" height="677" alt="Screenshot 2026-12-02 122154" src="https://github.com/user-attachments/assets/f0b99415-9768-4f4d-bcea-8efed25db688" />
+</p>
+
+---
+
 ## 🛠️ <a id="-technology-stack"></a>Technology Stack
 
 | Category | Technologies |
@@ -380,7 +424,6 @@ The dataset is a very small snapshot (3 rows × 3 columns) of restaurant‑level
 SQLGenPro/
 │
 ├── app/
-│   │
 │   ├── core/
 │   │   ├── __init__.py
 │   │   └── config.py
@@ -406,8 +449,14 @@ SQLGenPro/
 │   │   └── sql_validator.py
 │   │
 │   ├── ui/
-│   │   └── __init__.py
-|   |   └── main.py
+│   │   ├── __init__.py
+│   │   ├── analytics_dashboard.py
+│   │   ├── dashboard.py
+│   │   ├── query_history.py
+│   │   ├── saved_queries.py
+│   │   ├── schema_explorer.py
+│   │   ├── sql_assistant.py
+│   │   └── style.py
 │   │
 │   ├── __init__.py
 │   └── main.py
@@ -419,12 +468,15 @@ SQLGenPro/
 │   ├── test_groq.py
 │   └── test_sql_validator.py
 │
+├── .env
 ├── .env.example
 ├── .gitignore
 ├── docker-compose.yml
 ├── README.md
 └── requirements.txt
 ```
+
+<b><i>**Note:** Never commit your `.env` file to GitHub, as it contains sensitive API keys and database credentials. Keep it in `.gitignore`.</b></i>
 
 ---
 
